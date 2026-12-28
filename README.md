@@ -69,11 +69,11 @@
 
 - Intelligente Bildbearbeitung per Drag & Drop mit praeziser Steuerung von LoRA-Staerke (0.0-1.5), Inferenzschritten (10-60) und CFG Guidance Scale.
 - Dynamische Vergleichsleinwand sowie automatische Speicherung generierter Bilder samt JSON-Metadaten im gewaehlten Zielordner.
-- Direkte Veroeffentlichung in oeffentlichen und privaten Telegram-Kanaelen und Gruppen ueber die Bot API mit anpassbaren Beschreibungs-Vorlagen.
+- Direkte Veroeffentlichung in öffentlichen und privaten Telegram-Kanaelen und Gruppen über die Bot API mit anpassbaren Beschreibungs-Vorlagen.
 - Integrierte Galerie und Verlaufshistorie mit Schnellvorschau, Zwischenablage-Kopie, Loeschfunktion und erneutem Telegram-Versand.
-- Automatischer Start und Statusueberwachung des lokalen FastAPI- und PyTorch-Servers inklusive CUDA- und VRAM-Pruefung sowie 8 UI-Themes.
+- Automatischer Start und Statusueberwachung des lokalen FastAPI- und PyTorch-Servers inklusive CUDA- und VRAM-Prüfung sowie 8 UI-Themes.
 
-Laden Sie Setup.exe oder Portable.zip aus den GitHub Releases herunter, konfigurieren Sie Speicherordner und Telegram-Daten und starten Sie den lokalen Server ueber das Seitenmenue oder run_server.bat.
+Laden Sie Setup.exe oder Portable.zip aus den GitHub Releases herunter, konfigurieren Sie Speicherordner und Telegram-Daten und starten Sie den lokalen Server über das Seitenmenue oder run_server.bat.
 
 </div>
 
